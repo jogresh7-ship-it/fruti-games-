@@ -2459,5 +2459,11 @@
      "name": "WhosYourDaddy",
     "cover": "https://cdn.jsdelivr.net/gh/freebuisness/covers@main/791.png",
     "url": "{HTML_URL}/WhosYourDaddy.html" 
+     }  ,
+     {
+    "id": -407,
+     "name": "Castle Crashers",
+    "cover": "https://breadsci-313.mobilecoverage.com.au/s/EE0_FEFXflkgVgdiHT0MUT4GRx40BDFYHjgfOgwXKAtfQjcEN1ISORMnFlw4Fx0OPgA3RQNjFzURV2RcCl1_BjxQ.png",
+    "url": "{HTML_URL}/Castle_Crashers.html" 
      }  
 ]
